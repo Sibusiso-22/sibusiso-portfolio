@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Sibusiso Dlamini – IT Support Technician</title>
+<style>
+body { margin:0; font-family: Arial, Helvetica, sans-serif; background:#0b1c2d; color:#eaf2fb; }
+header { background:#0f2a44; padding:40px 20px; text-align:center; }
+header h1 { margin:0; font-size:2.4em; color:#ffffff; }
+header p { margin-top:10px; font-size:1.1em; color:#b9d6f2; }
+section { max-width:1000px; margin:40px auto; padding:0 20px; }
+h2 { color:#6fb1fc; border-bottom:2px solid #1f4e79; padding-bottom:8px; }
+.skills, .experience { display:grid; grid-template-columns: repeat(auto-fit, minmax(250px,1fr)); gap:20px; }
+.card { background:#102b46; padding:20px; border-radius:10px; box-shadow:0 4px 10px rgba(0,0,0,0.3); }
+footer { background:#0f2a44; text-align:center; padding:20px; margin-top:40px; font-size:0.9em; }
+a { color:#6fb1fc; text-decoration:none; }
+</style>
+</head>
+<body>
+
+
+<header>
+<h1>Sibusiso Dlamini</h1>
+<p>IT Support Technician</p>
+<p>📍 Durban, KwaZulu-Natal | 📞 063 884 5920 | ✉️ sibusisodlams8@gmail.com</p>
+</header>
+
+
+<section>
+<h2>About Me</h2>
+<p>
+I am an experienced IT Support Technician with strong skills in troubleshooting, remote support, and network management. I have hands-on experience supporting end users, managing Microsoft environments, and working with ISPs to resolve connectivity issues efficiently.
+</p>
+</section>
+
+
+<section>
+<h2>Skills</h2>
+<div class="skills">
+<div class="card">Windows & Windows Server Support</div>
+<div class="card">Microsoft 365 Administration</div>
+<div class="card">Remote & Onsite IT Support</div>
+<div class="card">Network Troubleshooting & ISP Escalations</div>
+<div class="card">Hardware, Cabling & CCTV Installation</div>
+<div class="card">VoIP, VPNs & Firewalls</div>
+</div>
+</section>
+
+
+<section>
+<h2>Experience</h2>
+<div class="experience">
+<div class="card">
+<h3>Help Desk Technician – Gigazone</h3>
+<p><em>May 2020 – Present | Durban, South Africa</em></p>
+<ul>
+<li>Provide ICT support to customers and internal technicians.</li>
+<li>Log, escalate, and follow up ISP-related faults.</li>
+<li>Support hardware, software, networks, and Microsoft environments.</li>
+<li>Remote desktop support for Windows systems.</li>
+</ul>
+</div>
+<div class="card">
+<h3>IT Technician (Fixed Term) – Digit-It</h3>
+<p><em>May 2019 – April 2020 | Midlands</em></p>
+<ul>
+<li>Windows & macOS support and advanced networking.</li>
+<li>Wireless networking and MikroTik / TP-Link routers.</li>
+<li>Onsite installations: cabling, UPS, access points, CCTV.</li>
+</ul>
+</div>
+<div class="card">
+<h3>Service Desk Technician – Geek Patrol</h3>
+<p><em>June 2018 – April 2019 | Umhlanga</em></p>
+<ul>
+<li>Service desk support using ticketing systems.</li>
+<li>Incident, problem, and change management.</li>
+<li>Remote network troubleshooting with ISPs.</li>
+</ul>
+</div>
+</div>
+</section>
+
+
+<section>
+<h2>Education</h2>
+<div class="card">
+<p><strong>Mangosuthu University of Technology</strong></p>
+<p>Information and Communication Technology</p>
+</div>
+<div class="card" style="margin-top:15px;">
+<p><strong>Mconjwana High School</strong></p>
+<p>Mathematics Literacy, English, History, Life Orientation, Agricultural Science, IsiZulu, Geography</p>
+</div>
+</section>
